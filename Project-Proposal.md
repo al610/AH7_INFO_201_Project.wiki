@@ -32,12 +32,12 @@ Our team will look at the data for all native brands, products, and their rating
 - Palm oil production
 
 ### 4.0 Information Visualizations
-![alt](photos/image_1.png)
+![alt](Project/photos/image_1.png)
 
 _Figure 1. This graphic uses color coding to show locations of endangered species around the globe. In our project, we propose to create a similar information visualization and allow users to explore country level details.
 (Source: Medium) [4]_
 
-![alt](photos/image_2.png)
+![alt](Project/photos/image_2.png)
 _Figure 2. This bar chart displays top importers of palm oil by country. In our project, we would like to implement something similar but by brand of ramen.
 (Source: USDA) [5]_
 
