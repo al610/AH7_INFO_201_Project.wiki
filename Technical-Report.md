@@ -33,3 +33,39 @@ This problem will be addressed by informing our audiences of all age groups, esp
 ### 2.0 MAIN RESEARCH QUESTION
 
 * What are the factors contributing to inequalities between genders in the workforce in the U.S?
+
+### 3.0 DATA SETS
+*
+1. Who created it?
+1. Why was it created?
+1. Where did you access it?
+1. What represents an “observation”?
+1. What “variables” does each observation have?
+1. How big is the data set? If it is a sub-set of a larger data set, how was the sub-set created?
+1. If the data set represents people, who has been included and who has been excluded?
+
+*
+1. Who created it?
+1. Why was it created?
+1. Where did you access it?
+1. What represents an “observation”?
+1. What “variables” does each observation have?
+1. How big is the data set? If it is a sub-set of a larger data set, how was the sub-set created?
+1. If the data set represents people, who has been included and who has been excluded?
+
+### 4.0 INFORMATION VISUALIZATIONS
+
+### 5.0 TECHNICAL DESCRIPTION OF SHINY APPLICATION
+
+### 6.0 CONCLUSION
+
+### 7.0 References
+
+
+### APPENDIX 1: DATA DICTIONARY
+### APPENDIX 2: REFLECTIONS
+* Anhabel Lee
+* Ming Yan:
+* Lee Shi:
+### APPENDIX 3: USE OF ENVISIONING CARDS
+[Indirect Stakeholders]()
