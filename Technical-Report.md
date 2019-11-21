@@ -53,9 +53,26 @@ This problem will be addressed by informing our audiences of all age groups, esp
 1. How big is the data set? If it is a sub-set of a larger data set, how was the sub-set created?
 1. If the data set represents people, who has been included and who has been excluded?
 
+* Gender Wage Gap Ratio
+
+"The gender wage gap is the percent by which hourly wages of female workers are less than hourly wages of male workers. It is also often expressed as a wage ratio (women’s share of men’s wages) by subtracting the gap from 100 percent." (Source 1)
+
+1. **Who created it?** Sourced by the CPS ORG of the Economic Policy Institute
+1. **Why was it created?** It calculates the gender wage gap ratio between men and women in the labor force based off of demographics 
+1. **Where did you access it?** The State of Working America Data Library which is a public open data source website found on https://www.epi.org/data/.  
+1. **What represents an “observation”?** An observation is surveying a sample and taking the hourly wage and calculating it "in the following manner: If a valid hourly wage was reported, that wage was used throughout our analysis. For salaried workers (those who report only a weekly wage), the hourly wage was the weekly wage divided by the hours worked. Outliers, i.e., persons with hourly wages below 50 cents or above $100 in 1989 dollars (adjusted by the CPI-U-RS consumer price index), were removed from the analysis. These yearly upper and lower bounds are presented in [the data]. CPS demographic weights were applied to make the sample nationally representative.""
+
+1. **What “variables” does each observation have?** "The regression-based gap is based on average wages and controls for gender, race and ethnicity, education, age, and geographic division. The log of the hourly wage is the dependent variable."
+1. **How big is the data set? If it is a sub-set of a larger data set, how was the sub-set created?** 
+This data shows 46 rows of observations from years 1973–2018 calculating the average hourly wage per gender and calculating gender wage gap with the averages. The data is a subsample from of a larger dataset by taking the averages of each year and gender.
+
+1. **If the data set represents people, who has been included and who has been excluded?** 
+The data includes men and women who are in the labor force— ages 16 and up— but excludes other genders such as the LGBTQ community and of course, retired citizens. "Workers who receive wages, salaries, commissions, tips, payment in kind, or piece rates, excluding self-employed workers."
+
 ### 4.0 INFORMATION VISUALIZATIONS
 
 ### 5.0 TECHNICAL DESCRIPTION OF SHINY APPLICATION
+For the histogram, we want to show the distribution of female yearly income as proportions of male ones under the same job. It is commonly accepted that histogram is good at showing distributions so we used histograms. The histogram shows that most females earn around 75 - 85% of male’s earnings per year. As for the boxplot, we want to look at specific differences. Boxplot is picked because it shows clearly where the mean and outliers located. When putting two boxplots vertically together, it is easy to compare them.
 
 ### 6.0 CONCLUSION
 
@@ -64,7 +81,7 @@ This problem will be addressed by informing our audiences of all age groups, esp
 
 ### APPENDIX 1: DATA DICTIONARY
 ### APPENDIX 2: REFLECTIONS
-* Anhabel Lee
+* Annabel Lee
 * Ming Yan:
 * Lee Shi: The gender wage gap has been a world-wide issues for long, however, is it still an issue in the United States of America after so many progresses have been made like the movement of feminism. Our focus is to explore the difference between male and female employees from the perspective of their yearly incomes across the country. From that, we also want to look at Seattle specifically and how hourly wages as well as number of employees hired are different for each gender.
 
