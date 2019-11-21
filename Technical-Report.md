@@ -34,23 +34,64 @@ The gender wage gap has been a world-wide issue for long time, however, is it st
 
 ### 3.0 DATA SETS
 ### Full-Time, Year-Round Workers and Median Earnings in the Past 12 Months by Sex and Detailed Occupation: 2016
-1. **Who created it?**
-1. **Why was it created?**
-1. **Where did you access it?**
+1. **Who created it?** Formulated by the Census Bureau, American Community Survey, and the 2016 Community Survey
+1. **Why was it created?** To get a yearly statistic of people in the labor force working full-time, year-round per occupation.
+1. **Where did you access it?**  Found on public enigma data source website and dataset is sourced by https://www.census.gov/data/tables/time-series/demo/industry-occupation/median-earnings.html
 1. **What represents an “observation”?**
+An observation is considered through population count, yearly earnings, and as percentages calculated through the part divided by the sum.
+
 1. **What “variables” does each observation have?**
+Occupational Category
+Enigma Serial ID
+An Enigma assigned serial id.
+Number Of Full-Time, Year-Round Workers Total Estimate
+Number Of Full-Time, Year-Round Workers Total Moe
+Number Of Full-Time, Year-Round Workers Men Estimate
+Number Of Full-Time, Year-Round Workers Men Moe
+Number Of Full-Time, Year-Round Workers Women Estimate
+Number Of Full-Time, Year-Round Workers Women Moe
+Percentage Of Women In Occupational Category Estimate
+Percentage Of Women In Occupational Category Moe
+Median Earnings In Dollars Total Estimate
+Median Earnings In Dollars Total Moe
+Median Earnings In Dollars Men Estimate
+Median Earnings In Dollars Men Moe
+Median Earnings In Dollars Women Estimate
+Median Earnings In Dollars Women Moe
+Women's Earnings As A Percentage Of Mens Earnings Estimate
+Women's Earnings As A Percentage Of Mens Earnings Moe
+
 1. **How big is the data set? If it is a sub-set of a larger data set, how was the sub-set created?**
+It has 18 fields and 558 rows of different occupational categories.
+
 1. **If the data set represents people, who has been included and who has been excluded?**
+It excludes part-time workers, self-employed workers and other gender minority groups like the LGBTQ community for example. It does include over 500 different occupational categories but there are other jobs that may not have counted.
+
 
 ### City of Seattle Wages: Comparison by Gender - Average Hourly Wage by Department
-1. **Who created it?**
+
+Average hourly wages for women and men sorted by City department and age range.
+
+1. **Who created it?** Created on February 4, 2015 by the City of Seattle and published on data.seattle.gov.
 1. **Why was it created?**
 1. **Where did you access it?** This dataset is intended for public access and use found on https://catalog.data.gov/dataset/city-of-seattle-wages-comparison-by-gender-average-hourly-wage-by-department-382fb.
-1. **What represents an “observation”?**
+1. **What represents an “observation”?** An observation is considered through hours, earnings, a ratio from men to women (gender gap), and by human count.
 1. **What “variables” does each observation have?**
-1. **How big is the data set? If it is a sub-set of a larger data set, how was the sub-set created?**
-1. **If the data set represents people, who has been included and who has been excluded?**
+Departmet,
+Job Titile,
+Female average Hourly Rate,
+No. Females Employed,
+Male Average Hourly Rate,
+No. Males Employed,
+Total Average Hourly Rate,
+Total No. Employed,
+Total Average of Months/ Longevity
 
+1. **How big is the data set? If it is a sub-set of a larger data set, how was the sub-set created?**
+The data has over 200 observations with 9 fields. No subset.
+
+1. **If the data set represents people, who has been included and who has been excluded?**
+Like the other data set, it excludes specific minority gender groups like the LGBTQ and self-employed workers.
 
 ### Gender Wage Gap Ratio
 
@@ -69,28 +110,42 @@ This data shows 46 rows of observations from years 1973–2018 calculating the a
 The data includes men and women who are in the labor force— ages 16 and up— but excludes other genders such as the LGBTQ community and of course, retired citizens. "Workers who receive wages, salaries, commissions, tips, payment in kind, or piece rates, excluding self-employed workers."
 
 ### 4.0 INFORMATION VISUALIZATIONS
-
-
-### 5.0 TECHNICAL DESCRIPTION OF SHINY APPLICATION
 For the histogram, we want to show the distribution of female yearly income as proportions of male ones under the same job. It is commonly accepted that histogram is good at showing distributions so we used histograms. The histogram shows that most females earn around 75 - 85% of male’s earnings per year. As for the boxplot, we want to look at specific differences. Boxplot is picked because it shows clearly where the mean and outliers located. When putting two boxplots vertically together, it is easy to compare them.
 
+### 5.0 TECHNICAL DESCRIPTION OF SHINY APPLICATION
+The major components of our shiny application are 5 pages, which includes the introduction page, about us page, visualization page, about the tech page and Conclusion Page. We loaded our two data sets via csv files. We used libraries such as shiny and dplyr. We used filter in library dplyr to get the data we want. We created a directory and put every R file into it, and we also have a directory called “data”, which stores the data sets we got. We have not really gotten involved with machine learning and we hope we can do more statistical analysis by showing our users with different options of interactive system.
+
 ### 6.0 CONCLUSION
-(1) The strengths and weaknesses of the project; (2) The
-main lessons that you learned; and (3) The future work that you or someone else might pursue.
+(1) The strengths and weaknesses of the project;
+The strengths of this project was our strong topic as it provided many sources, articles, and government policies that helped support our research and claim. Weaknesses included finding data that perfectly fit the conditions of the rubric (200 observations with 5 columns) because most of the data would be subsets of a larger sample. Another weakness was making sure our dataset had overlapping qualities to create connections that are not forceful.
+
+(2) The main lessons we have learned is to find our topic earlier on and do the research before finding too late that there is not enough evidence to support what we want to prove. We have also learned to communicate and collaborate better as a team by being more transparent and working around each others schedules.   
+
+3) In the future, I (Annabel) want to pursue a career that intersects information technology and design to create social good much like this meaningful project. Learning and wrangling with data taught me how I can powerfully capture my audiences not only with visual appeal but also empirically/ through logos.   
 
 ### 7.0 References
 [1] Economic Policy Institute, State of Working America Data Library, “[Gender Wage Gap](https://www.epi.org/data/#?subject=wagegap-mf),” 2019.
 
-[2]
+[2] Catalyst: https://www.catalyst.org/research/women-in-the-workforce-united-states/
 
-[3]
+[3] ACLU: https://www.aclu.org/know-your-rights/sex-discrimination/
 
 ### APPENDIX 1: DATA DICTIONARY
+| Variable Name                | Description                     | Data Type | Measurement Type |
+|------------------------------|---------------------------------|-----------|------------------|
+| Department                   | which department for occupation | string    | department       |
+| Job Title                    | title of occupation             | string    | job title        |
+| Average Hourly Rate          | average hourly earned in a year | numeral   | hours            |
+| Number Employed              | number of people employed       | numeral   | people           |
+| Average of Months/ Longevity | number of months worked         | numeral   | months           |
+| Total Average Hourly Rate    | average rate over months worked | numeral   | hours            |
+| Total Number Employed        | total men and women worked      | numeral   | people           |
+
 ### APPENDIX 2: REFLECTIONS
 
 * **Annabel Lee:** This project was challenging as a group because we originally struggled with trying to find data that fit the conditions of the requirement (over 200 observations with 5 columns) that could potentially relate to our ramen ratings dataset. After looking altogether on the internet, it was too difficult and seemed forceful to create assumptions and prove a point with data that did not seem sufficient. Thus we decided to change our direction completely to a topic that felt more relevant and with more accessible sources. We also learned how to communicate better and check-in with each other more often as the deadline approached. Personally, I will work on letting my group mates know more honestly where I am at and if the load is too much or not. This project positioned me to be the thinker and person that makes the connections within the data. In the near future of this project, I am interested in seeing how our discoveries with gender gap in wages is portrayed interactively.   
-* **Ming Yan:** During the preparation of this project, I have learned the importance of team working and communication. From a technical perspective, Shiny is not extremely hard and it is pretty fun to learn, however, it is very difficult to transform plots from ggplot to Shiny, and we got stuck when building a boxplot. In the future, everything will be planned forward well before this time so that each team member could contribute more equally and we should get in touch with the teaching team more frequent too. As for the project itself, more in depth analysis of the graphs will be done, and the graphs themselves will be improved to be easier to be interpreted and understood.
+* **Ming Yan:** During the preparation of this project, I have the importance of team working and communication. Before this project, our team did not have a good way of splitting the work and helping each other.From a technical perspective, Shiny is not extremely hard and it is pretty fun to learn. The whole concept of server, ui, is different from what we have learned before but it can be connected. Nevertheless, it is difficult to transform plots from ggplot to Shiny, and we got stuck when building a boxplot. Also, it is hard to make everyone work on the same project and we always run into errors when transporting codes. In the future, everything will be planned forward well before like what we did this time so that each team member could contribute more equally and we should get in touch with the teaching team more frequent too. As for the project itself, more in depth analysis of the graphs will be done, and the graphs themselves will be improved to be easier to be interpreted and understood.
 
-* **Lee Shi:**
+* **Lee Shi:** In this project, one thing I learned is how to find dataset and how to manipulate dataset to find what I am looking for. I came to realize the importance of being able to look at a raw data and analyze the relationship between variables, because without it, raw data doesn’t prove anything. Another important thing I learned is how to build a shiny application, the frustrating part is the beginning of looking at it, I had no idea how it works or how to write it. However, as I read codes from book and Shiny Gallery, I successfully understood it and I am able to write draw some interactive plots with it, which is a satisfying progress for me. I would continue learning it and enrich the shiny page for the final application. In addition, while building the shiny application, I feel my program is a little messy and not really helpful for debugging it if any bugs are found. In the future, I would start planning how to write the whole program before actually work on it. I am not good at coding, however, this project helped me with understanding how should I think as a coder and a thinker for how to organize a program.
 ### APPENDIX 3: USE OF ENVISIONING CARDS
-[Indirect Stakeholders](https://www.envisioningcards.com/envision_pdfs/Stakeholders-Indirect-Stakeholders.pdf)
+[Indirect Stakeholders](https://www.envisioningcards.com/envision_pdfs/Stakeholders-Indirect-Stakeholders.pdf) Used this envisioning card to help guide and understand my indirect and direct stakeholders of this topic.
