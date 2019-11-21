@@ -66,6 +66,7 @@ This problem will be addressed by informing our audiences of all age groups, esp
 ### APPENDIX 2: REFLECTIONS
 * Anhabel Lee
 * Ming Yan:
-* Lee Shi:
+* Lee Shi: The gender wage gap has been a world-wide issues for long, however, is it still an issue in the United States of America after so many progresses have been made like the movement of feminism. Our focus is to explore the difference between male and female employees from the perspective of their yearly incomes across the country. From that, we also want to look at Seattle specifically and how hourly wages as well as number of employees hired are different for each gender.
+
 ### APPENDIX 3: USE OF ENVISIONING CARDS
 [Indirect Stakeholders]()
